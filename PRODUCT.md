@@ -1135,3 +1135,7 @@ A guide like this is only useful if you can trust it, so it changes together wit
 - **You found something here that isn’t true?** That’s a bug, either in the guide or in the app. [Tell us](https://github.com/saadkamal/opensky/issues/new?template=bug.yml).
 
 `npm run check` makes sure that every screen is in this guide, that every link to a file works and that no two rules share a name. It can’t tell whether a sentence is still right. That’s up to us.
+
+## Windows voice companion
+
+The optional [voice script](docs/voice-agent.md) answers one spoken question at a time using a local server. It has no access to Opensky's desktop actions.
